@@ -1,0 +1,32 @@
+name: Refresh pick record
+
+# Copies the public pick record from the site once a day. The file is the same
+# one served at https://deucewire.com/picks.csv; nothing here needs a secret.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the record
+        run: |
+          curl --fail --silent --show-error --max-time 60 -o picks.new https://deucewire.com/picks.csv
+          # Refuse anything that is not the record: wrong header or no rows at all.
+          # The file can get shorter: it holds the current rule sets only.
+          head -1 picks.new | grep -q '^date,tournament,match,pick,odds,units,result,rules,venue,closing_price,score,reasoning,page$'
+          test "$(wc -l < picks.new)" -ge 2
+          mv picks.new picks/picks.csv
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh pick record"
+          git push

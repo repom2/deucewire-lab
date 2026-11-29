@@ -4,6 +4,10 @@ Result tables behind the research published at <https://deucewire.com/lab>. Each
 
 DeuceWire publishes daily tennis picks before the match and grades every one in public: <https://deucewire.com/picks> (today's bet sheet) and <https://deucewire.com/bot> (full record).
 
+## Pick record
+
+[`picks/picks.csv`](picks/) holds every bet the model has placed under its current rules, losses included, and is refreshed from the site once a day.
+
 ## Studies
 
 | Study | Finding | Tables | Last re-run |
