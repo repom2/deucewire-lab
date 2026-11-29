@@ -1,0 +1,3 @@
+Benchmark,Beat close,Avg CLV
+"Raw close, vig included (old method)",~40-56%,roughly flat
+Devigged fair close,~22-33%,-1 to -2 pp

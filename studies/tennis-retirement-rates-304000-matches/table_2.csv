@@ -1,0 +1,6 @@
+predictor,cells,rate
+Age,under 21 → 33+,"1.49% → 2.28%, monotone"
+Surface,grass vs hard vs clay,1.11% vs 1.86% vs 1.79%
+Tier,ATP tour vs ITF (M),1.29% vs 2.05%
+Draw stage,finals vs earlier rounds,1.46% vs 1.83–1.88%
+Load,100+ games in prior 7d vs fresh,2.89% vs 1.60%

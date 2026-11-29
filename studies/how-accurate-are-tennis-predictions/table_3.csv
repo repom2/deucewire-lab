@@ -1,0 +1,3 @@
+Predictor,Winner-pick accuracy,Brier score
+Devigged closing market,67.6%,0.204
+Our model blend,62.8%,0.225
