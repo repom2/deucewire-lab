@@ -8,6 +8,16 @@ DeuceWire publishes daily tennis picks before the match and grades every one in 
 
 [`picks/picks.csv`](picks/) holds every bet the model has placed under its current rules, losses included, and is refreshed from the site once a day.
 
+## Live data in an AI assistant
+
+DeuceWire also runs a free remote MCP server at `https://deucewire.com/mcp` (today's ATP and WTA matches, Pinnacle and Betfair prices, ELO, player profiles, head-to-head, Grand Slam entry lines). In Claude Code:
+
+```
+claude mcp add --transport http deucewire https://deucewire.com/mcp
+```
+
+Setup for Codex, Cursor and Claude.ai, and the same data as a JSON API: <https://deucewire.com/developers>
+
 ## Studies
 
 | Study | Finding | Tables | Last re-run |
