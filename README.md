@@ -22,6 +22,7 @@ Setup for Codex, Cursor and Claude.ai, and the same data as a JSON API: <https:/
 
 | Study | Finding | Tables | Last re-run |
 | --- | --- | --- | --- |
+| [Indoor Hard Is Its Own Surface: Elo Misses It, the Market Does Not](studies/indoor-hard-court-elo-blind-spot-10800-matches/) | Elo treats indoor and outdoor hard as one surface. On 10,792 matches the venue gap is worth 2 to 4pp beyond Elo, and the market prices most of it. | 3 | 2026-12-17 |
 | [Home Advantage in Tennis Is Real, and the Market Prices Half of It](studies/home-advantage-tennis-52000-matches/) | Home players beat their rating by +2.0pp (ATP) and +1.0pp (WTA) on 52,521 matches. The market already prices about half of it. No edge claimed. | 3 | 2026-10-09 |
 | [One in 28 Tennis Matches Ends in a Retirement](studies/tennis-retirement-rates-304000-matches/) | One in 28 matches ends in retirement. Base rates by tier, age and surface, and a 2.24x prior-retirement hazard, after two fixes to our detector. | 2 | 2026-10-09 |
 | [The Post-Title Dip in Tennis Is Rating Overshoot, Not a Letdown](studies/post-title-letdown-myth-64000-transitions/) | Players really do underperform after winning a title, by 3.5pp on 64,669 transitions. The cause is ELO overshoot, not emotion: runners-up dip the same. | 4 | 2026-10-09 |

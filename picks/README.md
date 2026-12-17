@@ -2,7 +2,7 @@
 
 Every bet the DeuceWire model has placed under its current rules, in one file: [`picks.csv`](picks.csv). The file is refreshed from <https://deucewire.com/picks.csv> once a day.
 
-When this page was written (2026-11-29) the file held 131 bets from 2026-10-17: 54 won, 68 lost, 3 push, 6 void, 0 not played yet. That is 54 wins from 122 settled bets.
+When this page was written (2026-12-15) the file held 139 bets from 2026-10-17: 56 won, 72 lost, 3 push, 8 void, 0 not played yet. That is 56 wins from 128 settled bets.
 
 The model stakes real money, and every bet was published before its match started. Losses are in the file. A bet that has not been revealed on the site yet is not in it either.
 
